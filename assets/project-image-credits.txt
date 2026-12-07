@@ -1,0 +1,11 @@
+Illustrative project images
+License: https://www.pexels.com/license/
+
+amira-retail: https://www.pexels.com/photo/selective-focus-photography-of-gift-box-1718168/
+cottonil-apparel: https://www.pexels.com/photo/clothes-rack-in-store-14585221/
+sharnouby-business-intelligence: https://www.pexels.com/photo/a-notebook-beside-a-laptop-with-graphs-6120209/
+olist-fulfillment: https://www.pexels.com/photo/industrial-warehouse-with-stacked-cardboard-boxes-34221998/
+retail-demand: https://www.pexels.com/photo/products-displayed-inside-a-supermarket-12081286/
+sms-spam-detection: https://www.pexels.com/photo/close-up-shot-of-a-person-sending-text-message-4921398/
+njerka-fitness: https://www.pexels.com/photo/people-standing-on-a-yoga-mat-exercising-with-dumbbells-6339487/
+event-management: https://www.pexels.com/photo/group-of-people-on-event-1047443/
